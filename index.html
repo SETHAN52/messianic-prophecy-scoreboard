@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Messianic Prophecy Scoreboard</title>
+  <meta name="description" content="A running ledger of Old Testament prophecies about the Messiah: 300+ foretold, 300+ fulfilled in Jesus Christ — and one promise still pending: “Behold, I am coming soon.” — Jesus" />
+  <meta name="theme-color" content="#0c0d10" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sethan52.github.io/messianic-prophecy-scoreboard/" />
+  <meta property="og:title" content="Messianic Prophecy Scoreboard" />
+  <meta property="og:description" content="300+ Old Testament prophecies about the Messiah. 300+ fulfilled in Jesus. Prophecy yet to be fulfilled: “Behold, I am coming soon.” — Jesus" />
+  <meta property="og:image" content="https://sethan52.github.io/messianic-prophecy-scoreboard/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Messianic Prophecy Scoreboard" />
+  <meta name="twitter:description" content="300+ Old Testament prophecies about the Messiah. 300+ fulfilled in Jesus. Prophecy yet to be fulfilled: “Behold, I am coming soon.” — Jesus" />
+  <meta name="twitter:image" content="https://sethan52.github.io/messianic-prophecy-scoreboard/assets/og-image.png" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Cinzel:wght@500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="site-hd">
+    <div class="emblem">
+      <img src="assets/emblem.svg" alt="" width="52" height="66" />
+    </div>
+    <h1 class="title">MESSIANIC PROPHECY SCOREBOARD</h1>
+    <p class="tagline">Old Testament Prophecies About Jesus Christ</p>
+  </header>
+
+  <main class="wrap">
+    <!-- Scoreboard -->
+    <section class="scoreboard" aria-labelledby="sb-title">
+      <h2 id="sb-title" class="vh">Scoreboard</h2>
+      <div class="cell">
+        <div class="num" data-count="300"><span class="v">300</span><span class="plus">+</span></div>
+        <div class="cell-label">Old Testament Prophecies<br />About the Messiah</div>
+        <div class="cell-sub">written over roughly 1,000 years</div>
+      </div>
+      <div class="cell">
+        <div class="num" data-count="300"><span class="v">300</span><span class="plus">+</span></div>
+        <div class="cell-label">Fulfilled in Jesus Christ<br />at His First Coming</div>
+        <div class="cell-sub">the Christian view</div>
+      </div>
+    </section>
+
+    <p class="footnote">
+      <sup><a href="#sources-title">1</a></sup> <b>300+</b> is the conservative figure given by <a href="https://www.gotquestions.org/prophecies-of-Jesus.html" target="_blank" rel="noopener">GotQuestions.org</a>: “Conservatively, Jesus fulfilled at least 300 prophecies in His earthly ministry.”
+      Scholars count differently depending on whether repeated prophecies, allusions, and “types” are included — other published counts are listed below.
+    </p>
+
+    <!-- Other counts -->
+    <section class="counts" aria-label="Other published counts and probability estimate">
+      <div class="count">
+        <div class="count-num">353</div>
+        <div class="count-label"><b>Prophecies fulfilled in Christ Jesus</b><br />itemized list, accordingtothescriptures.org<sup>2</sup></div>
+      </div>
+      <div class="count">
+        <div class="count-num">456</div>
+        <div class="count-label"><b>Old Testament verses</b> referring to the Messiah or His times<br />Alfred Edersheim<sup>1</sup></div>
+      </div>
+      <div class="count">
+        <div class="count-num">1 in 10<sup>17</sup></div>
+        <div class="count-label"><b>Odds</b> that any one man would fulfill just 8 specific messianic prophecies<br />Peter Stoner, <i>Science Speaks</i><sup>3</sup></div>
+      </div>
+    </section>
+
+    <!-- Pending -->
+    <section class="pending" aria-labelledby="pending-title">
+      <div class="pending-kicker">
+        <span id="pending-title">PROPHECY YET TO BE FULFILLED</span>
+        <span class="status"><span class="dot" aria-hidden="true"></span>PENDING</span>
+      </div>
+      <p class="pending-quote">“Behold, I am coming soon.”</p>
+      <div class="pending-attr">— Jesus</div>
+      <div class="pending-ref">Revelation 22:12 (ESV) · cf. Revelation 22:7, 22:20</div>
+      <p class="pending-note">
+        <b>Translation note:</b> The King James Version reads “Behold, I come quickly” (22:7, 22:12) and “Surely I come quickly” (22:20).
+        Revelation 22:20 (ESV): “He who testifies to these things says, ‘Surely I am coming soon.’ Amen. Come, Lord Jesus!”
+      </p>
+      <p class="response">“Amen. Come, Lord Jesus!” — Revelation 22:20</p>
+    </section>
+
+    <!-- Ledger -->
+    <section aria-labelledby="ledger-title">
+      <div class="section-hd">
+        <h2 id="ledger-title">FULFILLED PROPHECIES</h2>
+        <p><span id="ledger-count">47</span> well-known Old Testament prophecies, with the New Testament passages that record their fulfillment. Quotations are from the King James Version.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+        <input class="search" id="search" type="search" placeholder="Search prophecies or references…" aria-label="Search prophecies" />
+        <div class="results" id="results" aria-live="polite"></div>
+      </div>
+
+      <div class="ledger" id="ledger"></div>
+    </section>
+
+    <!-- Sources -->
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Sources &amp; Notes</h2>
+      <ol>
+        <li><b>GotQuestions.org</b>, “How many prophecies did Jesus fulfill?” — “One scholar, J. Barton Payne, has found as many as 574 verses in the Old Testament that somehow point to or describe or reference the coming Messiah. Alfred Edersheim found 456 Old Testament verses referring to the Messiah or His times. Conservatively, Jesus fulfilled at least 300 prophecies in His earthly ministry.” <a href="https://www.gotquestions.org/prophecies-of-Jesus.html" target="_blank" rel="noopener">gotquestions.org/prophecies-of-Jesus.html</a></li>
+        <li><b>According to the Scriptures</b>, “353 Prophecies Fulfilled in Christ Jesus” (chart). <a href="http://www.accordingtothescriptures.org/prophecy/353prophecies.html" target="_blank" rel="noopener">accordingtothescriptures.org/prophecy/353prophecies.html</a></li>
+        <li><b>Peter W. Stoner</b>, <i>Science Speaks</i> (Moody Press), ch. 3, “The Christ of Prophecy” — the chance that any man might have fulfilled all eight prophecies is “one in 10 to the 17th.” Quoted at <a href="https://bible.org/illustration/probability-prophecies-fulfilled" target="_blank" rel="noopener">bible.org</a>.</li>
+        <li><b>Josh McDowell</b>, <i>Evidence That Demands a Verdict</i>, ch. 9 — cites Floyd Hamilton quoting Canon Liddon: “332 distinct predictions which were literally fulfilled in Christ.”</li>
+        <li><b>Scripture quotations:</b> King James Version (public domain). The pending promise is quoted from the English Standard Version (ESV): “Behold, I am coming soon” (Revelation 22:12). The Holy Bible, English Standard Version®, copyright © 2001 by Crossway Bibles, a publishing ministry of Good News Publishers.</li>
+      </ol>
+      <p class="caveat">
+        Honest caveat: critics note that the larger lists (332, 353) include typological and indirect references, and that some Old Testament passages are read differently by Jewish interpreters. Even counting only the direct, clearly predictive passages, the ledger below shows dozens of specific details — birthplace, lineage, manner of death, resurrection — fulfilled in one person, Jesus of Nazareth.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-ft">
+    <p class="verse">“And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.” — Luke 24:27 (KJV)</p>
+  </footer>
+
+  <script src="data/prophecies.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

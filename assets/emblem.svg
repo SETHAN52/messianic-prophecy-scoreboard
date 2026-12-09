@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 104" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8dc8e"/>
+      <stop offset="1" stop-color="#c99a3f"/>
+    </linearGradient>
+  </defs>
+  <!-- eight-pointed star of Bethlehem -->
+  <g fill="url(#g)" opacity=".95">
+    <path d="M40 1 L43.2 12 L40 23 L36.8 12 Z"/>
+    <path d="M29 12 L40 8.8 L51 12 L40 15.2 Z"/>
+  </g>
+  <g stroke="#f6d27a" stroke-width="1.3" opacity=".8">
+    <path d="M33.2 5.2 L46.8 18.8"/>
+    <path d="M46.8 5.2 L33.2 18.8"/>
+  </g>
+  <!-- cross -->
+  <path d="M34.5 27 h11 v15 h15 v11 h-15 v46 h-11 v-46 h-15 v-11 h15 z" fill="url(#g)"/>
+</svg>
