@@ -416,3 +416,5 @@ blockquote cite{display:block;margin-top:4px;font-style:normal;font-family:ui-sa
   .site-hd{padding:26px 12px 20px}
   .title{font-size:clamp(30px,9.2vw,44px);letter-spacing:.04em}
 }
+
+.nowrap{white-space:nowrap}
