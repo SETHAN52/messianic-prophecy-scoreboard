@@ -51,7 +51,7 @@
           '<div class="ref"><span class="ref-k">Prophecy · Old Testament</span><span class="ref-v">' + esc(p.ot).replace(/([^;]+;?)\s*/g, '<span class="nowrap">$1</span> ') + "</span></div>" +
           '<div class="ref ref--nt"><span class="ref-k">Fulfillment · New Testament</span><span class="ref-v">' + esc(p.nt).replace(/([^;]+;?)\s*/g, '<span class="nowrap">$1</span> ') + "</span></div>" +
         "</div>" +
-        "<blockquote>“" + esc(p.quote) + "”<cite>" + esc(p.ot).replace(/([^;]+;?)\s*/g, '<span class="nowrap">$1</span> ') + " (KJV)</cite></blockquote>" +
+        "<blockquote>“" + esc(p.quote) + "”<cite>" + esc(p.ot).replace(/([^;]+;?)\s*/g, '<span class="nowrap">$1</span> ') + " (ESV)</cite></blockquote>" +
         '<p class="fulfill">' + esc(p.fulfillment) + "</p>" +
       "</article>"
     );
